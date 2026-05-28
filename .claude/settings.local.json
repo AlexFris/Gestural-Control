@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(ls -la \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\Gestural Control\\\\\" | head -30)",
+      "Read(//c/Users/20193339/PycharmProjects/**)"
+    ]
+  }
+}

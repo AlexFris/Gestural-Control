@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(mkdir \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\GestureControl\")",
+      "Bash(mkdir \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\GestureControl\\\\dataset\")",
+      "Bash(mkdir \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\GestureControl\\\\trained_model\")",
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\GestureControl\")",
+      "Bash(Select-Object Name, Length)",
+      "Bash(py --version)",
+      "Bash(.venv/Scripts/python.exe -c \"import mediapipe as mp; print\\(dir\\(mp\\)\\); from mediapipe.tasks.python.vision import HandLandmarker; print\\('HandLandmarker OK'\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"from mediapipe.tasks.python.vision import PoseLandmarker; print\\('PoseLandmarker OK'\\)\")",
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\20193339\\\\PycharmProjects\\\\Gestural Control\\\\dataset\\\\dial\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\20193339\\.claude\\projects\\c--Users-20193339-PycharmProjects-Gestural-Control\\memory",
+      "c:\\Users\\20193339\\PycharmProjects\\GestureControl"
+    ]
+  }
+}

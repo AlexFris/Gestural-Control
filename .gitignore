@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/settings.json
+
+# MediaPipe model files (large binaries — download separately)
+*.task
+
+# Trained gesture model (regenerate with train.py)
+trained_model/
+
